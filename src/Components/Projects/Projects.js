@@ -71,6 +71,27 @@ function Projects() {
                                 playsInline
                                 style={{width: '100%', height: 'auto', borderRadius: '10px'}}
                             >
+                                <source src="/RoadtrippyVid.mp4" type="video/mp4" />
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    }
+                    header="Roadtrippy"
+                    description="Roadtrippy is an AI road trip planner that turns your travel ambitions to a real itinerary. Type in a prompt and our AI reads your sentence and turns it into a structured trip with destinations, pace, group size, vibe then drafts a route. It shows which cities to stop in, and how many nights at each. From there, every recommended restaurant, cafe, bar, and activity is checked against the real world. Google Places and Foursquare confirm each spot actually exists and is open, while pulling in ratings and photos along the way. Drive times and distances between stops come from Google's Directions API, including automatic ferry detection so the pacing reflects real roads, not a guess. RoadTrippy is built for people who want a personally built road trip without spending hours on blogs and watching videos of places to visit, eat at, or explore. Just say what you want, and get a trip worth taking."
+
+                    tech={["Next.JS", "Machine Learning", "Multiple APIs", "Vercel"]}
+                />
+
+                <ProjectCard
+                    media={
+                        <div className="singleMedia">
+                            <video
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                style={{width: '100%', height: 'auto', borderRadius: '10px'}}
+                            >
                                 <source src="/ChessVid.mp4" type="video/mp4" />
                                 Your browser does not support the video tag.
                             </video>

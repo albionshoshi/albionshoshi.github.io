@@ -26,8 +26,9 @@ function About() {
                     I've worked on a wide range of Data Science and AI projects. I built a face-recognition app that reads
                     your emotion and generates a custom Spotify playlist to match it, and a machine-learning pipeline that
                     digs into advanced NBA analytics to identify the league's potential future stars. More recently I
-                    developed Warden, a budgeting app that uses Facebook Prophet to forecast a user's long-term finances
-                    and track investments, and I've trained reinforcement-learning agents including a chess bot capable
+                    developed Roadtrippy, an AI-powered road trip planner that transforms natural language travel prompts into structured
+                    itineraries with real-world venue validation using Google Places, Foursquare, and Directions APIs, and I've trained
+                    reinforcement-learning agents including a chess bot capable
                     of beating rated opponents on Chess.com. Across these projects I've worked with everything from XGBoost
                     and SVMs to deep neural networks, while also learning to collaborate on teams that ship real features by
                     grounding decisions in user research and feedback. Building real-world AI applications has shown me how
